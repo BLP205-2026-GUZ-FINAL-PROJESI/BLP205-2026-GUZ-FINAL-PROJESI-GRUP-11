@@ -1,0 +1,5 @@
+103|Veri Yapilari ve Algoritmalar|A. Yilmaz|420
+101|C++ Programlama Temelleri|E. Kaya|310
+105|Isletim Sistemleri|M. Demir|540
+102|Bilgisayar Aglari|S. Arslan|275
+104|Veritabani Sistemleri|Z. Celik|385
